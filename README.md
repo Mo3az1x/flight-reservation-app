@@ -38,24 +38,6 @@ python main.py
   └── .gitignore
 ```
 
-## Build Windows EXE (PyInstaller)
-```bash
-pip install pyinstaller
-pyinstaller --noconfirm --onefile --windowed --name main main.py
-```
-The executable appears in `dist/main.exe`.
-
-> Tip: If you want a custom icon, add `--icon icon.ico` (place `icon.ico` beside `main.py`).
-
-## Upload to GitHub
-```bash
-git init
-git add .
-git commit -m "Initial commit: Tkinter + SQLite flight reservation app"
-git branch -M main
-git remote add origin https://github.com/<your-username>/flight-reservation-tkinter
-git push -u origin main
-```
 
 ## Notes
 - Minimal validation is included (required fields + date format).
