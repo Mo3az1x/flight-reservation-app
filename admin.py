@@ -8,7 +8,7 @@ class AdminFlightsPage(ttk.Frame):
         super().__init__(parent, padding=12)
         self.controller = controller
         frame = ttk.Frame(self); frame.pack(expand=True, fill="both")
-        ttk.Label(frame, text="🛠️ Manage Flights", font=("Segoe UI", 20, "bold")).pack(pady=20)
+        ttk.Label(frame, text="🛠️ Manage Flights", font=("Segoe UI", 22, "bold")).pack(pady=16)
 
         # Table
         cols=("id","flight_number","departure","destination","date","price","total_seats")
@@ -33,10 +33,10 @@ class AdminFlightsPage(ttk.Frame):
 
         # Buttons
         btns = ttk.Frame(frame); btns.pack(pady=8)
-        ttk.Button(btns, text="New", command=self.clear_form).pack(side="left", padx=4)
-        ttk.Button(btns, text="Save", command=self.save).pack(side="left", padx=4)
-        ttk.Button(btns, text="Delete", command=self.delete).pack(side="left", padx=4)
-        ttk.Button(btns, text="Back", command=lambda: self.controller.show_page('HomePage')).pack(side="left", padx=4)
+        ttk.Button(btns, text="New", style="Secondary.TButton", command=self.clear_form).pack(side="left", padx=4)
+        ttk.Button(btns, text="Save", style="Primary.TButton", command=self.save).pack(side="left", padx=4)
+        ttk.Button(btns, text="Delete", style="Danger.TButton", command=self.delete).pack(side="left", padx=4)
+        ttk.Button(btns, text="Back", style="Secondary.TButton", command=lambda: self.controller.show_page('HomePage')).pack(side="left", padx=4)
 
         self.refresh()
 
